@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+    <header class="header">
+      <a href="#home" class="logo">
+        Nikhil <span>Saini</span>
+      </a>
+
+      <i class = "bx bx-menu" id = "menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="resume.pdf" download="resume.pdf">
+        <button class = "btn">Download Resume</button>
+      </a>
+    </header>
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h1>Hi, It's <span>Nikhil</span></h1>
+        <h3>
+          I'm a <span>Web Developer</span>
+        </h3>
+        <p>A Computer Science student specializing in Artificial Intelligence & Machine Learning, passionate about web development, problem-solving, and creating user-friendly applications.</p>
+
+        <div class="social-icons">
+          <a href="https://github.com/Nikhil-Saini-97">
+            <i class="bx bxl-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nikhil-009-saini?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/_nikhil_saini_07?igsh=dnpiOTdvdDZxcXo5">
+            <i class="bx bxl-instagram-alt"></i>
+          </a>
+
+
+        </div>
+
+        <div class="btn-group">
+          <a href="#contact" class = "btn">Contact</a>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <img src="portfolio_coding_avatar.png" alt="">
+      </div>
+    </section>
+
+
+    <section class="about" id="about">
+
+      <div class="about-img">
+        <img src="portfolio_coding_avatar.png" alt="">
+      </div>
+
+      <div class="about-content">
+
+        <h2>About <span>Me</span></h2>
+        <p>I am continuously improving my problem-solving skills through Data Structures and Algorithms using Java and regularly practice coding on platforms like LeetCode, HackerRank, and GeeksforGeeks. I enjoy learning new technologies and applying them by building practical projects.</p>
+      </div>
+    </section>
+
+
+    <section class="services" id="services">
+      <h2 class = "heading">Services</h2>
+
+      <div class="services-container">
+        <div class="service-box">
+          <div class="service-info">
+            <!-- <i class = "bx bxl-figma"></i> -->
+            <h4>Web Development</h4>
+            <p>I build modern, responsive, and user-friendly websites using HTML, CSS, and JavaScript. My focus is on creating clean, efficient, and visually appealing web solutions that deliver seamless performance across different devices and browsers.</p>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="service-info">
+            <i class="bx bxl-code"></i>
+            <h4>Frontend Development</h4>
+            <p>I create interactive and visually engaging user interfaces using HTML, CSS, and JavaScript. My focus is on developing responsive, accessible, and intuitive designs that provide smooth navigation and an excellent user experience.</p>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <div class="service-info">
+            <i class = "bx bxl-code-curly"></i>
+            <h4>Responsive Design</h4>
+            <p>I design responsive websites that adapt seamlessly to desktops, tablets, and smartphones using modern CSS techniques. My focus is on creating flexible layouts, smooth performance, and consistent user experiences across all screen sizes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="projects" id="projects">
+
+      <h2 class = "heading">Projects</h2>
+
+      <div class="project-box">
+
+        <div class="project-card">
+
+          <img src="02_ To-Do List.PNG" alt="">
+          <h2>Smart To-Do List</h2>
+          <p>A responsive task management application built using HTML, CSS, and JavaScript. Users can add, complete, and delete tasks with an intuitive interface, making it easy to organize daily activities and improve productivity.</p>
+          <div class="btn">Review Project</div>
+          
+        </div>
+        <div class="project-card">
+
+          <img src="05_Traffic Signal.PNG" alt="">
+          <h2>Traffic Signal Simulator</h2>
+          <p>An interactive traffic signal developed using HTML, CSS, and JavaScript. Application automatically switches between red, yellow, and green lights using timers, replicating the behavior of a real-world traffic signal.<p>
+          <div class="btn">Review Project</div>
+
+        </div>
+        <div class="project-card">
+
+          <img src="04_Cricket Playground.PNG" alt="">
+          <h2>Cricket Field Layout</h2>
+          <p>A visually appealing cricket field created using HTML and CSS that demonstrates advanced CSS positioning and layout techniques. The project showcases player placement on a static cricket ground with a clean, responsive design.</p>
+          <div class="btn">Review Project</div>
+
+        </div>
+        <div class="project-card">
+
+          <img src="07_ATM Machine.PNG" alt="">
+          <h2>ATM Machine</h2>
+          <p> A user-friendly ATM interface that allows customers to check their current balance, deposit funds, and withdraw cash in real-time. The system provides instant transaction feedback—as shown with the successful $1,200 deposit—ensuring a seamless and secure banking simulation experience.</p>
+          <div class="btn">Review Project</div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class = "heading">Contact <span>Me</span></h2>
+
+      <form action="#">
+
+        <div class="input-group">
+          <div class="input-box">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+          </div>
+
+          <div class="input-box">
+            <input type="number" placeholder="Phone Number">
+            <input type="text" placeholder="Subject">
+          </div>
+        </div>
+
+        <div class="input-group-2">
+          <textarea name="" id="" placeholder="Your Message" cols="30" rows="10"></textarea>
+          <input type="submit" value = "Send Message" class="btn">
+        </div>
+      </form>
+    </section>
+
+    
+    <footer class="footer">
+
+        <div class="social-icons">
+          <a href="https://github.com/Nikhil-Saini-97">
+            <i class="bx bxl-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nikhil-009-saini?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+
+          <a href="https://www.instagram.com/_nikhil_saini_07?igsh=dnpiOTdvdDZxcXo5">
+            <i class="bx bxl-instagram-alt"></i>
+          </a>
+
+        </div>
+
+        <ul class="list">
+
+          <li>
+            <a href="#">FAQ</a>
+          </li>
+
+          <li>
+            <a href="#services">Services</a>
+          </li>
+
+          <li>
+            <a href="#about">About</a>
+          </li>
+
+          <li>
+            <a href="#projects">Projects</a>
+          </li>
+
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <p class="copyright">
+          © Nikhil Saini | All Rights Reserved
+        </p>
+    </footer>
+
+  </body>
+      <script src="script.js"></script>
+</html>
